@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "taczscopelens"
+version = "0.1.0"
+displayName = "TaCZ Scope Lens FX"
+description = '''
+Client-side addon for TaCZ: scope shadow (crescent) that moves with your aim sway,
+edge vignette and colour fringing on the scope lens.
+'''
+
+[[dependencies.taczscopelens]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.taczscopelens]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.taczscopelens]]
+modId = "tacz"
+type = "optional"
+versionRange = "[1.0,)"
+ordering = "AFTER"
+side = "CLIENT"
